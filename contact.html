@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Me contacter · Gaspard Avon</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="contact.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap navigation">
+      <a class="brand" href="./index.html"><span aria-hidden="true">✳</span>Gaspard Avon</a>
+      <nav aria-label="Navigation principale">
+        <a href="./index.html#themes">Thèmes</a>
+        <a href="./index.html#parcours">Parcours</a>
+        <a class="nav-contact" href="./contact.html" aria-current="page">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section wrap contact-page">
+    <div>
+      <a class="back" href="./index.html">← Retour à l'accueil</a>
+      <p class="kicker">Contact</p>
+      <h2>Me contacter</h2>
+      <p style="margin:18px 0 10px">Cette page accepte les demandes de <strong>cours</strong>, de <strong>coaching</strong> et les offres d'emploi en <strong>CDD ou CDI</strong>.</p>
+      <p>Mes thèmes :</p>
+      <ul class="themes">
+        <li>Excel (tableaux croisés, formules)</li>
+        <li>Marketing digital (réseaux sociaux)</li>
+        <li>Prise de parole en public</li>
+        <li>Création de site web (HTML, CSS, GitHub Pages)</li>
+        <li>Préparation aux entretiens de stage</li>
+      </ul>
+    </div>
+
+    <form id="contact" novalidate>
+      <div class="row">
+        <label for="nom">Nom et prénom
+          <input id="nom" name="nom" type="text" minlength="2" maxlength="80" autocomplete="name" required>
+        </label>
+        <label for="email">Votre e-mail
+          <input id="email" name="email" type="email" autocomplete="email" required>
+        </label>
+      </div>
+      <label for="organisation">École ou entreprise (facultatif)
+        <input id="organisation" name="organisation" type="text" maxlength="120">
+      </label>
+      <label for="message">Votre demande
+        <textarea id="message" name="message" minlength="10" maxlength="1500" required></textarea>
+      </label>
+      <div class="row">
+        <label for="date_souhaitee">Date souhaitée (facultatif)
+          <input id="date_souhaitee" name="date_souhaitee" type="date">
+          <span class="hint">Le créneau sert seulement pour une demande de coaching.</span>
+        </label>
+        <label for="heure_souhaitee">Heure souhaitée (facultatif)
+          <select id="heure_souhaitee" name="heure_souhaitee">
+            <option value=""></option>
+            <option value="09:00">09:00</option>
+            <option value="12:30">12:30</option>
+            <option value="17:00">17:00</option>
+            <option value="18:00">18:00</option>
+          </select>
+        </label>
+      </div>
+      <button class="button primary" id="envoyer" type="submit">Envoyer ma demande</button>
+      <p id="retour" role="status" aria-live="polite"></p>
+    </form>
+  </main>
+
+  <footer><div class="wrap"><span>© 2026 Gaspard Avon</span><a href="./index.html">Accueil</a></div></footer>
+</body>
+</html>
